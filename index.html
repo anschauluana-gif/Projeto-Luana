@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>Em busca do Capacete perdido</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-passo0.png" alt="">
+            <p>Um dia desses, um piloto de F1 chamado Charles Leclerc perdeu seu capacete antes de uma corrida muito importante que acontecera GP do México, ele precisa muito dele vamos ajudar ele a procurar seu capacete!</p>
+            <button class="btn-proximo" data-proximo="1">Paddock</button>
+            <button class="btn-proximo" data-proximo="2">Sala dos Engenheiros</button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>Você começa sua jornada no Paddock, procurando no seu armário.</p>
+            <button class="btn-proximo" data-proximo="3">Procurar capacete no armário</button>
+            <button class="btn-proximo" data-proximo="4">Desistir e voltar para a Sala da Ferrari</button>
+        </div>
+        <div class="passo" id="passo-2">
+            <p>Na Sala dos Engenheiros, você começa a procurar pela sala de controle, depois pela sala de alinhamento para ver o que tem la dentro. Por qual você começa?</p>
+            <button class="btn-proximo" data-proximo="5">Pela sala de controle</button>
+            <button class="btn-proximo" data-proximo="6">procurar pela sala de alinhamento</button>
+        </div>
+        <div class="passo" id="passo-3">
+            <p>No armário, você encontra um capacete azul com o número 55,mas seu capacete é vermelho e com o número 16
+                </p>
+            <button class="btn-proximo" data-proximo="7">Seguir para procurar na sala de reunião</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <img src="jj.webp" alt="imagem voltando para casa e desitindo da aventura">
+            <p>Você decide desistir porque não achou e vai voltar para a sala da Ferrari, muito desapontado.</p>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>Na Sala de controle, um dos engenheiros aponta ter visto em uma das mesas.-6">
+            <p>Pocurando nas mesas, você não encontra.</p>
+            <button class="btn-proximo" data-proximo="8">Voltar e procure na sala de alinhamento.</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>No corredor, a busca pelo capacete ainda continua, e na sua frente existe dois lados que você pode seguir.</p>
+            <button class="btn-proximo" data-proximo="9">Seguir pelo corredor à esquerda</button>
+            <button class="btn-proximo" data-proximo="10">Seguir pelo corredor à direita</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>a direita da sala de alinhamento, que esta trancada, leva você a uma sala de descanco onde você avista o capacete.</p>
+            <button class="btn-proximo" data-proximo="11">Entrar na sala de descanco.</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <p>O corredor  à esquerda termina em uma área restrita dos pilotos. E n enhum sinal do capacete.</p>
+            <button class="btn-proximo" data-proximo="12">Retornar e tentar o outro lugar</button>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
